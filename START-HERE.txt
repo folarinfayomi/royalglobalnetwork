@@ -1,0 +1,17 @@
+ROYAL GLOBAL NETWORK - HOW TO RUN THIS PROJECT
+
+Do NOT double-click index.html. Modern websites like this one cannot run that way.
+
+A) Put it live (recommended)
+   1. Upload everything in this folder to your GitHub repo (see README.md).
+   2. Vercel builds it automatically. Nothing else to do.
+
+B) Run it on your own computer
+   1. Install Node.js (https://nodejs.org, the LTS version).
+   2. Open a terminal inside this folder.
+   3. Run:  npm install
+   4. Run:  npm run dev
+   5. Open the address it prints (usually http://localhost:5173).
+
+The folders node_modules and dist are NOT included on purpose. They are created for you
+by "npm install" and "npm run build", and Vercel creates them on its own.
